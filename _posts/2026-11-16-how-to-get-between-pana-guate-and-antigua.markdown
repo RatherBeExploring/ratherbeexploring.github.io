@@ -12,7 +12,7 @@ image: panafeatured.jpg
 
 Vendors offering direct shuttles to Antigua and Atitlán are plentiful at Guatemala City's La Aurora Airport, and these can be easily had for $20-30 USD.  This is a good option if you have many bags, are arriving late, or are a nervous traveller.  If none of these apply, then local *camionetas* (which foreigners love to call "chicken busses") are a better option: for not much more time you will save some money and have a far more exciting journey, alongside locals who are happy to help you out along the way.
 
-## Where to Go in Atitán?
+## Where to Go in Atitlán?
 
 The easiest place to get to is **Panajachel** ("Pana").  This is the city through which I travelled both ways, to and from San Juan la Laguna.  There are also direct *camionetas* between Guatemala City ("Guate") and major tourist hubs around the lake, including San Marcos and San Juan.  There are only one or two busses a day in each direction, so the downside is that you'll have to plan your day around catching them; locals know the schedules, so message your Airbnb host or hotel/hostel owner.
 
