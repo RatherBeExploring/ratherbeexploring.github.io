@@ -1,8 +1,8 @@
---- 
+---
 layout: post
 title: "How to Get Between Panajachel, Guatemala City, and Antigua by Chicken Bus"
 date: "November 16, 2026"
-description: "No need to take a pricey, cramped, and isolated tourist shuttle.  Local camionetas, or "chicken busses", are frequent, safe, and reliable—all at a fraction of the cost."
+description: "No need to take a pricey, cramped, and isolated tourist shuttle.  Local camionetas, or chicken busses, are frequent, safe, and reliable—all at a fraction of the cost."
 image: panafeatured.jpg
 ---
 
