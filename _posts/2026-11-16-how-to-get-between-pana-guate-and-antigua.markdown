@@ -18,7 +18,7 @@ The easiest place to get to is **Panajachel** ("Pana").  This is the city I used
 
 ## Direct Bus Between Guate and Pana
 
-Most blogs and guides outline a horror story of long connections to get between the two cities…usually, these end with a link to book their preferred shuttle.  In fact there are direct *camionetas*, making the journey very easy.  These leave from the intersection of **41 Calle and 8A Avenida**; search for *Parada de Buses Rebuli** on Google Maps.  There are four busses a day as of November 2026: 07:30, 10:30, 11:30, and 13:00.  As always in Central America, these timings are approximate: my 10:30 bus actually left at 10:19, so aim to be there at least 15 minutes early (especially if you're catching the 11:30: miss that, and you won't be in Pana in time to catch your *lancha* elsewhere on the lake).
+Most blogs and guides outline a horror story of long connections to get between the two cities…usually, these end with a link to book their preferred shuttle.  In fact there are direct *camionetas*, making the journey very easy.  These leave from the intersection of **41 Calle and 8A Avenida**; search for *Parada de Buses Rebuli* on Google Maps.  There are four busses a day as of November 2026: 07:30, 10:30, 11:30, and 13:00.  As always in Central America, these timings are approximate: my 10:30 bus actually left at 10:19, so aim to be there at least 15 minutes early (especially if you're catching the 11:30: miss that, and you won't be in Pana in time to catch your *lancha* elsewhere on the lake).
 
 <div class="centered-block">
 <img src="/assets/img/pana1.jpg" alt="Green school bus waiting in Guatemala City.">
