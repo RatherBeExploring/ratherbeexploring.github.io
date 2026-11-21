@@ -14,7 +14,7 @@ Vendors offering direct shuttles to Antigua and Atitlán are plentiful at Guatem
 
 ## Where to Go in Atitán?
 
-The easiest place to get to is **Panajachel** ("Pana").  This is the city I used to both arrive at and depart from Atitlán.  There are also direct *camionetas* between Guatemala City ("Guate") and major tourist hubs around the lake, including San Marcos and San Juan.  There are only one or two busses a day in each direction, so the downside is you'll have to plan your day around catching them; locals know the schedules, so message your Airbnb host or hotel/hostel owner.
+The easiest place to get to is **Panajachel** ("Pana").  This is the city through which I travelled both ways, to and from San Juan la Laguna.  There are also direct *camionetas* between Guatemala City ("Guate") and major tourist hubs around the lake, including San Marcos and San Juan.  There are only one or two busses a day in each direction, so the downside is that you'll have to plan your day around catching them; locals know the schedules, so message your Airbnb host or hotel/hostel owner.
 
 ## Direct Bus Between Guate and Pana
 
@@ -78,4 +78,4 @@ Total fare **Q43**, and roughly 3.5-4 hours including waiting.  I never waited m
 
 ## Is It Safe?
 
-**Yes.**  Anyone trying to convince you otherwise is usually trying to sell you a shuttle ticket.  Usual common sense rules apply: keep valuables in sight, don't show signs of wealth.  Theft on public transit in Guatemala is opportunistic, not violent: if you keep your phone in your front pocket, it won't go for a wander.  Drivers and assistants are also honest in Guatemala, unlike other Central American countries.  Still though, it's best to pay with exact change to let them know that you know what the price is—or if you need change, keep facing them after handing them a Q50/100 note to show you know change is expected.
+**Yes.**  Anyone trying to convince you otherwise is usually trying to sell you a shuttle ticket.  Common sense rules apply: keep valuables in sight, don't show signs of wealth.  Theft on public transit in Guatemala is opportunistic, not violent: if you keep your phone in your front pocket, it won't go for a wander.  Drivers and assistants are also honest in Guatemala, <a href="http://ratherbeexploring.github.io/blog/penas-blancas-crossing-by-foot-from-costa-rica-to-nicaragua/" target="_blank" rel="noopener noreferrer">unlike other Central American countries</a>.  Still though, it's best to pay with exact change to let them know that you know what the price is—or if you need change, keep facing them after handing them a Q50/100 note to show you know change is expected.
