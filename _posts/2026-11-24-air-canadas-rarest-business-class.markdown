@@ -17,7 +17,7 @@ Business class upgrades on Air Canada come with nearly all of the perks offered 
 <p>Unlike at Air Canada's hubs, priority check-in actually means something at outstations.</p>
 </div>
 
-Guatemala City's La Aurora International Airport is a poorly-designed mess, and it took me three tries to find the entrance to immigration (and I'm hardly an inexperienced flyer).  There is minimal signage, and half of the signs that do exist point the wrong way.  Once I was in the right place it took me about five minutes to clear passport control and security.  No priority screening was offered, though frankly it wasn't necessary.
+Guatemala City's La Aurora International Airport is a poorly-designed mess, and it took me three tries to find the entrance to immigration.  There is minimal signage, and half of the signs that do exist point the wrong way.  Once I was in the right place it took me about five minutes to clear passport control and security.  No priority screening was offered, and none was necessary.
 
 I appreciated Air Canada's proactive email after check-in letting me know to pick up my checked bag before clearing customs in Montreal.  This little detail is different depending on country, airport, and airline: sometimes bags are checked through for domestic connections, sometimes not, and more than once I have waited for a bag that wasn't waiting for me.
 
@@ -51,9 +51,9 @@ The Copa Club was a step up from sitting in the terminal, with reasonably-fast i
 
 Air Canada also grants lounge access to business class passengers with a same-day onward connection in economy, though if you are flying on an upgraded ticket you will be directed to the lower-tier Maple Leaf Lounge at airports that also have a Signature Suite.  This didn't matter for me, since either way I would have ended up in the same, unremarkable lounge I have visited before: the Domestic Maple Leaf Lounge in Montreal.  It was loud and crowded, but it had draught Guinness (a staple in Air Canada's Montreal lounges) so was alright with me for my one-hour layover.
 
-## Boarding Seat
+## Boarding and Seat
 
-<a href="https://ratherbeexploring.github.io/blog/business-class-on-air-canadas-a220/" target="_blank" rel="noopener noreferrer">Air Canada is usually good at enforcing boarding zones</a>.  The gate in Guatemala City (an airport without many widebody flights) was crowded, but zones were clearly marked and enforced.  Business class passengers regardless of fare board in zone one, which started boarding before it was actually called.  There was no annoying "boarding-but-not-really" wait on the jetbridge, and I was soon stepping on board.  As I usually do when travelling alone on aircraft with an older 2-2-2 layout I selected a middle seat.  A crew member asked if I would be alright switching from 4F to 3F to reunite a couple, which was perfectly fine with me and the best way to handle such situations.
+<a href="https://ratherbeexploring.github.io/blog/business-class-on-air-canadas-a220/" target="_blank" rel="noopener noreferrer">Air Canada is usually good at enforcing boarding zones</a>.  The gate in Guatemala City (an airport without many widebody flights) was crowded, but zones were clearly marked and enforced.  Business class passengers regardless of fare category board in zone one, which started boarding before it was actually called.  There was no annoying "boarding-but-not-really" wait on the jetbridge, and I was soon stepping on board.  As I usually do when travelling alone on aircraft with an older 2-2-2 layout, I selected a middle seat.  A crew member asked if I would be alright switching from 4F to 3F to reunite a couple, which was perfectly fine with me and the best way to handle such situations.
 
 <div class="centered-block">
 <img src="/assets/img/aca3306.jpg" alt="Seat pair on board, showing two brown seats each with a water bottle, bedding, menu, amenity kit, and headphones.">
@@ -95,7 +95,7 @@ Two headphone jacks were available for the provided headphones, which was a nice
 <p>The hourglass stewardess is another sign of this plane's age.</p>
 </div>
 
-The IFE screen was not a touchscreen, and could only be controlled by a remote located under the right armrest.  This would stop working randomly, and was not responsive.  Business class passengers and Aeroplan members seated in any cabin get free, unrestricted WiFi on Air Canada flights within North America, which did let me get a few hours of work done on this flight.  Annoyingly this is restricted to a single device at one time: you cannot have both your phone and laptop connected at once, and connecting one to check messages will disconnect the other.  This is, frankly, stupid.
+The IFE screen was not a touchscreen, and could only be controlled by a remote located under the right armrest.  This would stop working randomly, and was not responsive even when it did work.  Business class passengers and Aeroplan members seated in any cabin get free, uncapped WiFi on Air Canada flights within North America, which did let me get a few hours of work done on this flight.  Annoyingly this is restricted to a single device at one time: you cannot have both your phone and laptop connected at once, and connecting one to check messages will disconnect the other.  This is, frankly, stupid.
 
 <div class="centered-block">
 <img src="/assets/img/aca33011.jpg" alt="Black headphones hanging from a coat hook.">
@@ -118,17 +118,17 @@ Service started with a hot towel around seven minutes after takeoff.  A few minu
     <button class="gallery-nav prev" aria-label="Previous">&#10094;</button>
 
     <div class="gallery-slide active">
-      <img src="aca33014.jpg" alt="Business class meal selection.">
+      <img src="/assets/img/aca33014.jpg" alt="Business class meal selection.">
       <div class="caption">The descriptions may or may not match what you are actually served.</div>
     </div>
 
     <div class="gallery-slide">
-      <img src="aca33015.jpg" alt="Business class wine list.">
+      <img src="/assets/img/aca33015.jpg" alt="Business class wine list.">
       <div class="caption">A decent selection for a regional flight, just don't expect your crew to know anything about them.</div>
     </div>
 
     <div class="gallery-slide">
-      <img src="aca33016.jpg" alt="Business class liquour, cocktail, beer, hot/cold drink, and snack list.">
+      <img src="/assets/img/aca33016.jpg" alt="Business class liquour, cocktail, beer, hot/cold drink, and snack list.">
       <div class="caption">Three proper cocktails must make service a breeze...right?</div>
     </div>
 
@@ -136,25 +136,25 @@ Service started with a hot towel around seven minutes after takeoff.  A few minu
   </div>
 </div>
 
-Following this, crew came through offering a bar service.  I had a glass of sparkling wine, which came with a ramekin of almonds and cashews.  The passenger across from me ordered a Negroni (and "keep them coming", which he sure did).  I draw your attention, humble reader, to the menu on this flight: just four cocktails, one of which is really a mixed drink with both ingredients in the name.  Crew, therefore, need to remember three drinks, each with three ingredients.  The flight attendant serving my aisle didn't know how to make a Negroni, so helped herself to my menu, which she kept until I asked for it back around 15 minutes later.  All three crew members serving business class on this flight were at least 40 years old, yet the female flight attendant serving my aisle seemed to have skipped whatever training Air Canada is allowed to offer nowadays: she knew nothing about the wines on offer, never proactively offered refills, and despite being visible in the cabin seemed to be moving around a lot with no idea what she was meant to be doing.
+Following this, crew came through offering a bar service.  I had a glass of sparkling wine, which came with a ramekin of almonds and cashews.  The passenger across from me ordered a Negroni (and "keep them coming", which he sure did).  I draw your attention, humble reader, to the menu on this flight: just four cocktails, one of which is really a mixed drink with both ingredients in the name.  Crew, therefore, need to remember three drinks, each with three ingredients.  The flight attendant serving my aisle didn't know how to make a Negroni, so helped herself to my menu, which she kept until I asked for it back around 15 minutes later.  All three crew members serving business class on this flight were at least 40 years old, yet the female flight attendant serving my aisle seemed was woefully inexperienced: she knew nothing about the wines on offer, never proactively offered refills, and despite being visible in the cabin seemed to be moving around a lot with no idea of what she was meant to be doing.
 
 <div class="centered-block">
 <img src="/assets/img/aca33017.jpg" alt="Large off-white tray table, with human hand placed on top for scale.">
 <p>The tray table was stable and sturdy...surely it deserves better than an upside-down napkin?</p>
 </div>
 
-Meal service was interrupted for half an hour on the flight crew's instruction, about ten minutes of which was necessary for mild turbulence.  The flight attendant serving the other aisle, who ended up serving most of the cabin, acknowledged that the flight deck "jumped the gun" a bit, but did his best to make up for it.  After half an hour it goes without saying that most if not all passengers would want a refill, and so he brought the cart around and had all of his passengers served back to front in about five minutes.  On my aisle, meanwhile, the frazzled flight attendant seemed surprised when every time she brought out a meal tray the passenger also requested a drink.  The result was a dozen or more trips to and from the galley.  I'm not shy with the call button when it's needed, and ended up flagging down a more competent crew member for a top up of wine and sparkling water.
+Meal service was interrupted for half an hour on the flight crew's instruction, about ten minutes of which was necessary for mild turbulence.  The flight attendant assigned to the other aisle, who ended up serving most of the cabin, acknowledged that the flight deck "jumped the gun" a bit, but did his best to make up for it.  After half an hour it goes without saying that most if not all passengers would want a refill, and so he brought the cart around and had all of his passengers served back to front in about five minutes.  On my aisle, meanwhile, the frazzled flight attendant seemed surprised when every time she brought out a meal tray the passenger also requested a drink.  The result was a dozen or more trips to and from the galley.  I'm not shy with the call button when it's needed, and ended up flagging down a more competent crew member for a top up of wine and sparkling water.
 
 <div class="centered-block">
 <img src="/assets/img/aca33018.jpg" alt="Glass of sparkling wine and ramekin of nuts, the latter sitting atop a paper napkin.">
 <p>I would've liked to have read what I was drinking.  Shame the crew needed my menu more than I did.</p>
 </div>
 
-Once the interrupted meal service was concluded, service did smoothen out.  Crew were visible in the aisles when permitted by the flight deck, and were responsive to call bells and passenger requests.  I settled in with a Hop Valley IPA (which had not been properly chilled) and requested a snack, which was promptly delivered.  A snack service was also offered three hours into the flight.  Of note: the business class "snack basket" is identical to what I was offered in economy on my connecting flight, so I guess the business class perk is you get more of them, whenever you want?
+Once the interrupted meal service was concluded, service did smoothen out.  Crew were visible in the aisles when permitted by the flight deck, and were responsive to call bells and passenger requests.  I settled in with a Hop Valley IPA (which had not been properly chilled) and requested a snack, which was promptly delivered.  A snack service was also offered three hours into the flight.  Of note: the business class "snack basket" is identical to what I was offered in economy on my connecting flight, so I guess the business class perk is you get more of them, whenever you want?  Even American offers "premium" snacks in business class.
 
 ## Cost and Final Thoughts
 
-I booked this as a paid upgrade when checking in online, for $205.20 USD.  This was a corporate booking so since I did not pay for the base fare, I was more receptive than usual to paid upgrade offers…but even had I paid for the economy ticket myself, I absolutely would still have paid this to upgrade.  Granted that this was a last-minute one-way fare, Air Canada wanted an absurd $2,500+ CAD to book business class outright from GUA-YUL-YTZ—and that's with the YUL-YTZ leg being in economy.  That is silly, but at around $40 USD per flight hour, I thought the upgrade was excellent value.  As this flight showed, Air Canada struggles with service consistency—so my rule for upgrades to and cash bookings for business class with them is: would I be happy with only the added comfort of the seat for the additional cost?  Here the answer was yes: since the upgrade was so cheap, the lacklustre service and poor meal didn't bother me.  I'll be flying Air Canada back from Central America again next month, and was once again able to snag a cheap business class fare thanks this time to a creative routing.  While I wouldn't trust them with a full-fare business class ticket, cheap upgrades and creative itineraries (usually booked through United) leave me happy despite Air Canada's inconsistency.
+I booked this as a paid upgrade when checking in online, for $205.20 USD.  This was a corporate booking so since I did not pay the base fare myself, I was more receptive than usual to paid upgrade offers…but even had I personally paid for the economy ticket, I absolutely would still have paid this modest price to upgrade.  Granted that this was a last-minute one-way fare, Air Canada wanted an absurd $2,500+ CAD to book business class outright from GUA-YUL-YTZ—and that's with the YUL-YTZ leg being in economy.  That is silly, but at around $40 USD per flight hour, I thought the upgrade was excellent value.  As this flight showed, Air Canada struggles with service consistency—so my rule for upgrades to and cash bookings for business class with them is: would I be happy with only the added comfort of the seat for the additional cost?  Here the answer was yes: since the upgrade was so cheap, the lacklustre service and poor meal didn't bother me.  I'll be flying Air Canada back from Central America again next month, and was once again able to snag a cheap business class fare thanks this time to a creative routing.  While I wouldn't trust them with a full-fare business class ticket, cheap upgrades and creative itineraries (usually booked through United) leave me happy despite Air Canada's inconsistency.
 
 <div class="centered-block">
 <img src="/assets/img/aca33019.jpg" alt="Boarding an Air Canada Express Q400 by the front stairs, showing port engine and night sky.">
