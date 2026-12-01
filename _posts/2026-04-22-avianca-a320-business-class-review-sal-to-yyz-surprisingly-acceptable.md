@@ -63,7 +63,7 @@ I was there around 07:00 local time, so breakfast was being served.  Hot options
 
 There were two automatic coffee machines in the lounge: the one next to the food always had a line, the other one never did.  It will never cease to amaze me why some of the best coffee growing countries serve some of the worst coffee…I don't know what unholy combination of beans and chemical milk was dispensed into my cup, but it tasted more like a slightly-off hot chocolate than a cappuccino.  Still, at least I didn't have to line up for it.
 
-It's worth noting that alcohol is not served until 14:00, which is just plain cheap.  For reference on my last visit to the domestic Maple Leaf Lounge in Toronto you could get a drink as of 11:00, and in lounges across Europe self-serve beer and wine is common around the clock. 
+It's worth noting that alcohol is not served until 14:00, which is just plain cheap.  For reference on my last visit to the domestic Maple Leaf Lounge in Toronto you could get a drink as of 11:00, and in lounges across Europe <a href="https://ratherbeexploring.github.io/blog/short-haul-business-class-with-austrian-airlines/" target="_blank" rel="noopener noreferrer">self-serve beer and wine is common around the clock</a>. 
 
 <div class="centered-block">
 <img src="/assets/img/avianca6.jpg" alt="Small plate of food at the Avianca lounge in El Salvador.">
