@@ -6,7 +6,7 @@ description: "Leaving El Salvador by land is quick and easy: orderly process, En
 image: amatillofeatured.jpg
 ---
 
-<p class="intro"><span class="dropcap">T</span>he El Amatillo land crossing isn't for the faint of heart: while the Salvadoran side is straightforward and safe, in Honduras the opposite is true.  Hours-long lines and dangerous heat lead to a literal boiling point among the locals in line, that can and does erupt into confrontation.  The corrupt officials don't help either.</p>
+<p class="intro"><span class="dropcap">T</span>he El Amatillo land crossing isn't for the faint of heart: while the Salvadoran side is straightforward and safe, in Honduras the opposite is true.  Hours-long lines and dangerous heat lead to a boiling point among the locals in line, that can and does erupt into confrontation.  The corrupt officials don't help either.</p>
 
 ## Introduction
 
